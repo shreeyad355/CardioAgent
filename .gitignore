@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+ptbxl_cache/
+*.log
+.env
+.streamlit/secrets.toml
+full_ptbxl/train/
+full_ptbxl/val/
+full_ptbxl/test/
+*.part
